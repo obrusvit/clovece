@@ -2,6 +2,8 @@
 
 Open `index.html` in a browser. No build step, no server.
 
+<img src="docs/clovece.png" alt="The board in the middle of a four-player game" width="480">
+
 - `engine.js` – rules and computer player, shared by the page and the simulator
 - `index.html` – the game
 - `test/` – `node --test test/`
